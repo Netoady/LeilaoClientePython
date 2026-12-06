@@ -1,4 +1,4 @@
-import threading;
+import threading
 
 class Ouvir_Serve(threading.Thread):
 
