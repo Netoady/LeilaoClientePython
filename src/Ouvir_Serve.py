@@ -13,7 +13,7 @@ class Ouvir_Serve(threading.Thread):
                 linha = self.arquivo_socket.readline()
                 if not linha:
                     break
-                print(linha.rstrip())
+                print(f"\n{linha.rstrip()}")
         except OSError:
             pass
         finally:

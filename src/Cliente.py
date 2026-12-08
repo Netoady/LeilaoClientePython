@@ -15,17 +15,17 @@ def main():
             cliente_socket.connect((HOST, PORT))
             print("CLIENTE CONECTADO!!!!!")
 
-        with cliente_socket.makefile("r", encoding= "utf-8", newline="\n") as arquivo_socket:
+            with cliente_socket.makefile("r", encoding= "utf-8", newline="\n") as arquivo_socket:
 
-            thread_ouvir = Ouvir_Serve(arquivo_socket, ativo)
-            thread_ouvir.start()
+                thread_ouvir = Ouvir_Serve(arquivo_socket, ativo)
+                thread_ouvir.start()
 
-            thread_menu = Menu_cliente(cliente_socket, ativo)
-            thread_menu.iniciar()
+                thread_menu = Menu_cliente(cliente_socket, ativo)
+                thread_menu.Iniciar()
 
-            ativo.clear()
+                ativo.clear()
     except OSError as e:
         print(f"Erro de Conexão: {e}")
 
-    if __name__ == "__main__":
-        main()
+if __name__ == "__main__":
+    main()
