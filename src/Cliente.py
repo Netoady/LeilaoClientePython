@@ -5,7 +5,7 @@ from Ouvir_Serve import Ouvir_Serve
 from Menu_cliente import Menu_cliente
 
 def main():
-    HOST = "?.?.?.?"
+    HOST = "127.0.0.1"
     PORT = 12345
     ativo = threading.Event()
     ativo.set()
